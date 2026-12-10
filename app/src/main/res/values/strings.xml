@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">LecturaApp</string>
+    <string name="control_de_lectura">CONTROL DE LECTURA</string>
+    <string name="libros_leidos">Libros leídos: </string>
+    <string name="añadir_libro">Añadir libro</string>
+    <string name="restar_libro">Restar libro</string>
+    <string name="ver_resumen">Ver resumen</string>
+    <string name="resumen">RESUMEN</string>
+    <string name="buen_habito_lector">¡Buen hábito lector!</string>
+    <string name="mal_habito_lector">Debes leer más libros</string>
+    <string name="volver">Volver</string>
+</resources>
